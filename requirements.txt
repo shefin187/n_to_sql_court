@@ -1,0 +1,4 @@
+psycopg[binary]
+sqlglot
+python-dotenv
+langchain-groq
